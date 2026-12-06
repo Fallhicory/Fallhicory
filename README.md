@@ -1,15 +1,12 @@
 <h1 align="center">Hi! 👋</h1>
-
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=Fallhicory&left_text=visitors&logo=github" alt="visitor badge"/>
 </div>
-
 <br/>
 
 <h3 align="left">👩‍💻 About Me</h3>
 <p align="left">
   I'm based in France.<br>
-
 </p>
 
 <ul>
@@ -52,5 +49,4 @@
   <a href="https://tryhackme.com/p/Fallhicory">
     <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
   </a>
-
 </div>
