@@ -37,15 +37,7 @@
 </div>
 
 <br/>
-
-<h3 align="left">📫 Connect with Me</h3>
-
 <div align="left">
-  <a href="mailto:kammermayermathias@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://discord.com/users/529707438354726912">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   <a href="https://tryhackme.com/p/Fallhicory">
     <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
   </a>
