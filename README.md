@@ -12,7 +12,7 @@
 <ul>
   <li>🔭 Currently exploring: <b>Cybersecurity, Linux & Embedded systems (Arduino / Raspberry Pi)</b></li>
   <li>🌱 Learning more about: <b>Low-level programming (C/C++) & Scripting</b></li>
-  <li><b>I build and experiment mostly locally for fun (if I am not lazy or creative) or 3D printing</b></li>
+  <li><b>I build and experiment mostly locally for fun or 3D printing</b></li>
 </ul>
 
 <h3 align="left">🛠 Languages and Tools</h3>
